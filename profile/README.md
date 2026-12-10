@@ -14,6 +14,6 @@ LinkedIn https://www.linkedin.com/company/luxicon-ai
 
 Contact john@luxicon.ai
 
-Founder John Evrard
+Cofounder John Evrard
 
 Legal entity Blacktie Labs (Geneva) SA, Rue du Stand 40, 1204 Geneva, Switzerland

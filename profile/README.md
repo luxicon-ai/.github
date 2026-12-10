@@ -1,0 +1,19 @@
+# Luxicon
+
+The AI vertical for the luxury economy and all its sectors. From intelligence to decision to execution.
+
+Luxury is one clientele served by 17 sectors, from fashion, watches and jewelry to hospitality, private aviation, yachting, art and private banking. Each house sees one part of that clientele. Luxicon connects them into one intelligence layer.
+
+It draws on proprietary intelligence, built through partnerships, proprietary data, and its own surveys, research and reports. It reasons across them with evidence. It turns the answer into a decision, and it is built to carry that decision through to execution, so that what is decided is what is delivered.
+
+Luxicon was founded in Geneva and is expanding, with its operation based in New York. In partnership with Standortförderung Kanton Bern and be-advanced.
+
+Website https://luxicon.ai
+
+LinkedIn https://www.linkedin.com/company/luxicon-ai
+
+Contact john@luxicon.ai
+
+Founder John Evrard
+
+Legal entity Blacktie Labs (Geneva) SA, Rue du Stand 40, 1204 Geneva, Switzerland

@@ -12,8 +12,14 @@ Website https://luxicon.ai
 
 LinkedIn https://www.linkedin.com/company/luxicon-ai
 
+Built In NYC https://www.builtinnyc.com/company/luxicon
+
+Hugging Face https://huggingface.co/luxicon
+
+Wikidata https://www.wikidata.org/wiki/Q142443468
+
 Contact john@luxicon.ai
 
-Cofounder John Evrard
+Cofounder John Evrard ([Hugging Face](https://huggingface.co/john-evrard), [Wikidata](https://www.wikidata.org/wiki/Q142443614))
 
 Legal entity Blacktie Labs (Geneva) SA, Rue du Stand 40, 1204 Geneva, Switzerland

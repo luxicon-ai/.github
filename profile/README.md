@@ -8,6 +8,8 @@ It draws on proprietary intelligence, built through partnerships, proprietary da
 
 Luxicon was founded in Geneva and is expanding, with its operation based in New York. In partnership with Standortförderung Kanton Bern and be-advanced.
 
+Luxicon hosts a [student project](https://projectmatch.app/one-clientele-many-sectors) in the Data Discovery Program at the UC Berkeley College of Computing, Data Science, and Society.
+
 Website https://luxicon.ai
 
 LinkedIn https://www.linkedin.com/company/luxicon-ai

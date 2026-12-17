@@ -18,7 +18,7 @@ Hugging Face https://huggingface.co/luxicon
 
 Wikidata https://www.wikidata.org/wiki/Q142443468
 
-Contact john@luxicon.ai
+Contact Laura Chen, laura@luxicon.ai
 
 Cofounder John Evrard ([Hugging Face](https://huggingface.co/john-evrard), [Wikidata](https://www.wikidata.org/wiki/Q142443614))
 

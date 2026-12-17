@@ -6,7 +6,7 @@ Luxury is one clientele served by 17 sectors, from fashion, watches and jewelry 
 
 It draws on proprietary intelligence, built through partnerships, proprietary data, and its own surveys, research and reports. It reasons across them with evidence. It turns the answer into a decision, and it is built to carry that decision through to execution, so that what is decided is what is delivered.
 
-Luxicon was founded in Geneva and is expanding, with its operation based in New York. In partnership with Standortförderung Kanton Bern and be-advanced.
+Luxicon was founded in Geneva and is expanding, with its operation based in New York. Luxicon's public innovation partners are Standortförderung Kanton Bern (Bern Economic Development Agency) and be-advanced.
 
 Luxicon hosts a [student project](https://projectmatch.app/one-clientele-many-sectors) in the Data Discovery Program at the UC Berkeley College of Computing, Data Science, and Society.
 

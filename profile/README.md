@@ -6,9 +6,27 @@ Luxury is one clientele served by 17 sectors, from fashion, watches and jewelry 
 
 It draws on proprietary intelligence, built through partnerships, proprietary data, and its own surveys, research and reports. It reasons across them with evidence. It turns the answer into a decision, and it is built to carry that decision through to execution, so that what is decided is what is delivered.
 
-Luxicon was founded in Geneva and is expanding, with its operation based in New York. Luxicon's public innovation partners are Standortförderung Kanton Bern (Bern Economic Development Agency) and be-advanced.
+Luxicon was founded in Geneva and is expanding, with its operation based in New York.
 
-Luxicon hosts a [student project](https://projectmatch.app/one-clientele-many-sectors) in the Data Discovery Program at the UC Berkeley College of Computing, Data Science, and Society.
+## Academic and Public Institutions
+
+### Data Discovery Program
+
+UC Berkeley College of Computing, Data Science, and Society
+
+The Data Discovery Program connects undergraduate research teams with live, real-world datasets from industry, academia, and public institutions. Over the course of a semester, students operate under dedicated project leads to examine core questions brought forward by Luxicon.
+
+[One Clientele, Many Sectors](https://projectmatch.app/one-clientele-many-sectors)
+
+### Public Innovation Partners
+
+Standortförderung Kanton Bern
+
+As the economic development agency of the Canton of Bern, Switzerland, Standortförderung Kanton Bern advances business establishment and growth across the region through strategic advisory, institutional introductions, and technological support for high-impact, innovative initiatives, providing a foundational framework for Luxicon's expansion.
+
+be-advanced
+
+The innovation agency of the Canton of Bern for high-growth SMEs, be-advanced brings together entrepreneurial expertise, tailored venture programs, and direct access to a curated network of seasoned scientists and investors alongside which Luxicon builds.
 
 Website https://luxicon.ai
 

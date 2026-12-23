@@ -8,6 +8,20 @@ It draws on proprietary intelligence, built through partnerships, proprietary da
 
 Luxicon was founded in Geneva and is expanding, with its operation based in New York.
 
+## AI for the Luxury Industry
+
+Luxicon is a vertical AI platform for the luxury industry. It researches markets, studies what clients value and shapes strategy. It is made for the leaders of luxury houses and the teams who prepare their decisions.
+
+They can bring it the questions that define a year. Should a jeweler enter a new market, and with which offer? What holds the attention of art collectors today? What can a fashion house learn from private aviation?
+
+A tool made for one sector sees that sector well. Luxicon covers 17, because the person choosing a necklace may also be choosing a jet.
+
+A general assistant brings broad knowledge of the world. Luxicon adds a Data Room of research licensed or commissioned for luxury, together with the trade press and findings from its own surveys. Answers lead back to their evidence.
+
+People reach it through Slack, WhatsApp and Microsoft Teams. The thinking begins where the conversation already is.
+
+John Evrard, cofounder, designs the product. Students in UC Berkeley's Data Discovery Program explore its research questions, and in Switzerland it counts Standortförderung Kanton Bern and be-advanced as public innovation partners.
+
 ## Academic and Public Institutions
 
 ### Data Discovery Program

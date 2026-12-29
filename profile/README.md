@@ -22,6 +22,22 @@ People reach it through Slack, WhatsApp and Microsoft Teams. The thinking begins
 
 John Evrard, cofounder, designs the product. Students in UC Berkeley's Data Discovery Program explore its research questions, and in Switzerland it counts Standortförderung Kanton Bern and be-advanced as public innovation partners.
 
+## How Luxicon Compares
+
+A leader in luxury can take a hard question to several places.
+
+General AI models come from companies such as OpenAI, Anthropic and Google DeepMind, and they reason across almost every field. McKinsey, BCG and Bain practice strategy consulting, with teams that advise organizations in many industries.
+
+Luxicon is the specialist. It is domain-specific AI for the luxury economy, covering 17 sectors that share the same clients. The reasoning comes from a foundation model, whether Claude, GPT or Gemini. The luxury evidence comes from Luxicon.
+
+A fashion house can ask about its clients and learn from how they collect, travel and bank. The reply shows its sources. When a question calls for more, Luxicon researches it in depth and writes the document.
+
+| | What it brings | Scope | Form of the answer |
+|---|---|---|---|
+| General AI models | Reasoning and broad knowledge | Almost any subject | Text, code or images, on request |
+| Strategy consultancies | Advisory teams and their experience | Many industries | Analysis and recommendations for each client |
+| Luxicon | Luxury evidence, joined to the reasoning of a foundation model | Luxury, across 17 sectors | A sourced reply in chat, or a full document in the voice of the house |
+
 ## Academic and Public Institutions
 
 ### Data Discovery Program

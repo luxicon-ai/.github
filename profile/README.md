@@ -2,6 +2,8 @@
 
 The AI vertical for the luxury economy and all its sectors. From intelligence to decision to execution.
 
+Luxicon moves through three stages, intelligence, decision and execution, inside the workflow a team already has. A hotel group could begin with a question about returning guests, weigh the evidence and agree on a plan, which Luxicon is built to carry into the group's own tools.
+
 Luxury is one clientele served by all its sectors, from fashion, watches and jewelry to hospitality, private aviation, yachting, art and private banking. Each house sees one part of that clientele. Luxicon connects them into one intelligence layer.
 
 It draws on proprietary intelligence, built through partnerships, proprietary data, and its own surveys, research and reports. It reasons across them with evidence. It turns the answer into a decision, and it is built to carry that decision through to execution, so that what is decided is what is delivered.
@@ -20,7 +22,9 @@ A general assistant brings broad knowledge of the world. Luxicon adds a Data Roo
 
 People reach it through Slack, WhatsApp and Microsoft Teams. The thinking begins where the conversation already is.
 
-John Evrard cofounded Luxicon alongside seasoned luxury industry leaders. He conceived it and leads its strategy, product and design. Students in UC Berkeley's Data Discovery Program explore its research questions, and in Switzerland it counts Standortförderung Kanton Bern and be-advanced as public innovation partners.
+John Evrard cofounded Luxicon alongside seasoned luxury industry leaders. He conceived it and leads its strategy, product and design.
+
+Luxicon works with a growing network of academic and public institutions to advance its research, data science, and technology. It hosts a student research project in the Data Discovery Program at the UC Berkeley College of Computing, Data Science, and Society in California, and partners with Standortförderung Kanton Bern (Bern Economic Development Agency) and be-advanced in Switzerland.
 
 ## How Luxicon Compares
 

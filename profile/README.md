@@ -2,7 +2,7 @@
 
 The AI vertical for the luxury economy and all its sectors. From intelligence to decision to execution.
 
-Luxury is one clientele served by 17 sectors, from fashion, watches and jewelry to hospitality, private aviation, yachting, art and private banking. Each house sees one part of that clientele. Luxicon connects them into one intelligence layer.
+Luxury is one clientele served by all its sectors, from fashion, watches and jewelry to hospitality, private aviation, yachting, art and private banking. Each house sees one part of that clientele. Luxicon connects them into one intelligence layer.
 
 It draws on proprietary intelligence, built through partnerships, proprietary data, and its own surveys, research and reports. It reasons across them with evidence. It turns the answer into a decision, and it is built to carry that decision through to execution, so that what is decided is what is delivered.
 
@@ -14,13 +14,13 @@ Luxicon is a vertical AI platform for the luxury industry. It researches markets
 
 They can bring it the questions that define a year. Should a jeweler enter a new market, and with which offer? What holds the attention of art collectors today? What can a fashion house learn from private aviation?
 
-A tool made for one sector sees that sector well. Luxicon covers 17, because the person choosing a necklace may also be choosing a jet.
+A tool made for one sector sees that sector well. Luxicon covers all sectors, because the person choosing a necklace may also be choosing a jet.
 
 A general assistant brings broad knowledge of the world. Luxicon adds a Data Room of research licensed or commissioned for luxury, together with the trade press and findings from its own surveys. Answers lead back to their evidence.
 
 People reach it through Slack, WhatsApp and Microsoft Teams. The thinking begins where the conversation already is.
 
-John Evrard, cofounder, designs the product. Students in UC Berkeley's Data Discovery Program explore its research questions, and in Switzerland it counts Standortförderung Kanton Bern and be-advanced as public innovation partners.
+John Evrard cofounded Luxicon alongside seasoned luxury industry leaders. He conceived it and leads its strategy, product and design. Students in UC Berkeley's Data Discovery Program explore its research questions, and in Switzerland it counts Standortförderung Kanton Bern and be-advanced as public innovation partners.
 
 ## How Luxicon Compares
 
@@ -28,7 +28,7 @@ A leader in luxury can take a hard question to several places.
 
 General AI models come from companies such as OpenAI, Anthropic and Google DeepMind, and they reason across almost every field. McKinsey, BCG and Bain practice strategy consulting, with teams that advise organizations in many industries.
 
-Luxicon is the specialist. It is domain-specific AI for the luxury economy, covering 17 sectors that share the same clients. The reasoning comes from a foundation model, whether Claude, GPT or Gemini. The luxury evidence comes from Luxicon.
+Luxicon is the specialist. It is domain-specific AI for the luxury economy, covering all sectors that share the same clients. The reasoning comes from a foundation model, whether Claude, GPT or Gemini. The luxury evidence comes from Luxicon.
 
 A fashion house can ask about its clients and learn from how they collect, travel and bank. The reply shows its sources. When a question calls for more, Luxicon researches it in depth and writes the document.
 
@@ -36,7 +36,7 @@ A fashion house can ask about its clients and learn from how they collect, trave
 |---|---|---|---|
 | General AI models | Reasoning and broad knowledge | Almost any subject | Text, code or images, on request |
 | Strategy consultancies | Advisory teams and their experience | Many industries | Analysis and recommendations for each client |
-| Luxicon | Luxury evidence, joined to the reasoning of a foundation model | Luxury, across 17 sectors | A sourced reply in chat, or a full document in the voice of the house |
+| Luxicon | Luxury evidence, joined to the reasoning of a foundation model | Luxury, across all sectors | A sourced reply in chat, or a full document in the voice of the house |
 
 ## Academic and Public Institutions
 
